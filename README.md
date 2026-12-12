@@ -53,7 +53,7 @@ jupyter lab notebooks/report.ipynb
 - **Test the knock-on hypothesis directly.** Use each aircraft's tail number (`tailnum`) to follow its flights through the day and measure how much of a delay is inherited from its previous flight.
 - **Estimate the weather effect with more controls**, for example a regression that includes month, hour, airport, airline and destination weather at the same time.
 - **Predict delays.** Train a model that predicts whether a flight will leave more than 15 minutes late from information known in advance (schedule, airline, weather forecast), validated on later months than those used for training.
- Done in [flight-delay-model](https://github.com/VictorRomeroHerrerosdeTejada/flight-delay-model).
+- Done in [flight-delay-model](https://github.com/VictorRomeroHerrerosdeTejada/flight-delay-model).
 
 ---
 *Author: Víctor Romero Herreros de Tejada · [LinkedIn](https://www.linkedin.com/in/v%C3%ADctor-romero-herreros-de-tejada-18092a24b)*
